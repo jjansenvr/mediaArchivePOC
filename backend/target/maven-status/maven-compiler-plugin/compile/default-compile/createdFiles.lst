@@ -1,0 +1,5 @@
+com\example\videoviewerbackend\service\S3PresignService.class
+com\example\videoviewerbackend\config\CorsConfig.class
+com\example\videoviewerbackend\config\AppConfig.class
+com\example\videoviewerbackend\VideoViewerBackendApplication.class
+com\example\videoviewerbackend\web\PresignController.class

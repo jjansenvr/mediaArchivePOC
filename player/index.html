@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title>S3 HLS Video Viewer (Plyr)</title>
+	<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/plyr@3/dist/plyr.css">
+	<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+	<main class="container">
+		<section class="video-section">
+			<div id="videoTitle" class="video-title" hidden>
+				<h2 id="videoTitleText"></h2>
+			</div>
+			<div class="player-wrap">
+				<video id="player" playsinline controls crossorigin="anonymous" controlsList="nodownload"></video>
+				<div id="errorBanner" class="error" hidden></div>
+			</div>
+		</section>
+
+		<section class="controls">
+			<input id="manifestUrl" type="url" placeholder="https://dxxxxx.cloudfront.net/path/to/master.m3u8" autocomplete="off">
+			<button id="loadBtn" type="button">Load</button>
+		</section>
+	</main>
+
+	<script src="https://cdn.jsdelivr.net/npm/hls.js@latest"></script>
+	<script src="https://cdn.jsdelivr.net/npm/plyr@3/dist/plyr.polyfilled.min.js"></script>
+	<script src="app.js"></script>
+</body>
+</html>
+

@@ -1,0 +1,153 @@
+* {
+	box-sizing: border-box;
+}
+
+html, body {
+	margin: 0;
+	padding: 0;
+	height: 100%;
+	font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+	background: #ffffff;
+	color: #333333;
+	line-height: 1.6;
+}
+
+.container {
+	max-width: 1200px;
+	margin: 0 auto;
+	padding: 32px 20px 48px;
+}
+
+.video-section {
+	margin-bottom: 40px;
+}
+
+.video-title {
+	text-align: center;
+	margin-bottom: 24px;
+	padding: 20px;
+	background: linear-gradient(135deg, #ff6600, #ff8533);
+	border-radius: 12px;
+	color: white;
+	box-shadow: 0 4px 12px rgba(255, 102, 0, 0.3);
+}
+
+.video-title h2 {
+	margin: 0;
+	font-size: 28px;
+	font-weight: 700;
+	text-shadow: 0 2px 4px rgba(0, 0, 0, 0.2);
+}
+
+.player-wrap {
+	position: relative;
+	max-width: 1000px;
+	margin: 0 auto;
+	background: #f8f8f8;
+	border-radius: 12px;
+	padding: 24px;
+	box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+	border: 1px solid #e0e0e0;
+}
+
+.player-wrap video {
+	width: 100%;
+	border-radius: 8px;
+	background: #000;
+	box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
+}
+
+.controls {
+	display: flex;
+	gap: 12px;
+	max-width: 800px;
+	margin: 0 auto;
+	padding: 20px;
+	background: #f8f8f8;
+	border-radius: 12px;
+	border: 1px solid #e0e0e0;
+}
+
+.controls input[type="url"] {
+	flex: 1 1 auto;
+	padding: 14px 16px;
+	border-radius: 6px;
+	border: 2px solid #e0e0e0;
+	background: #ffffff;
+	color: #333333;
+	outline: none;
+	font-size: 16px;
+	transition: border-color 0.2s ease;
+}
+
+.controls input[type="url"]:focus {
+	border-color: #ff6600;
+	box-shadow: 0 0 0 3px rgba(255, 102, 0, 0.1);
+}
+
+.controls button {
+	padding: 14px 24px;
+	border-radius: 6px;
+	border: none;
+	background: #ff6600;
+	color: white;
+	cursor: pointer;
+	font-size: 16px;
+	font-weight: 600;
+	transition: background-color 0.2s ease;
+	white-space: nowrap;
+}
+
+.controls button:hover {
+	background: #e55a00;
+}
+
+.controls button:active {
+	background: #cc4d00;
+}
+
+.error {
+	margin-top: 16px;
+	padding: 12px 16px;
+	border-radius: 6px;
+	border: 1px solid #ffcdd2;
+	background: #ffebee;
+	color: #c62828;
+	font-size: 14px;
+	font-weight: 500;
+}
+
+/* Plyr theme tweaks to match NN.nl design */
+::root {
+	--plyr-color-main: #ff6600;
+	--plyr-video-background: #000000;
+	--plyr-video-control-color: #ffffff;
+	--plyr-video-control-background-hover: rgba(255, 102, 0, 0.8);
+	--plyr-video-control-color-hover: #ffffff;
+}
+
+/* Responsive design */
+@media (max-width: 768px) {
+	.container {
+		padding: 20px 16px 32px;
+	}
+	
+	.video-title h2 {
+		font-size: 24px;
+	}
+	
+	.player-wrap {
+		padding: 16px;
+	}
+	
+	.controls {
+		flex-direction: column;
+		gap: 8px;
+		padding: 16px;
+	}
+	
+	.controls button {
+		width: 100%;
+	}
+}
+
